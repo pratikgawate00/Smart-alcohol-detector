@@ -1,1 +1,1 @@
-# Smart-alcohol-detector
+# Alcohol Detection & Monitoring System (IoT Enabled)
