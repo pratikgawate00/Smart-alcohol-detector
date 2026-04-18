@@ -23,9 +23,6 @@ The system uses Blynk Console to monitor:
 * Jumper Wires
 * WiFi Module (if using Arduino)
 
-## 📊 Dashboard Preview
-
-(Add your Blynk screenshot here)
 
 ## 🔌 Working
 
